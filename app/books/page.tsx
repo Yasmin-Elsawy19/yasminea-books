@@ -35,7 +35,10 @@ const currentSearch = search || "best seller";
 
       <CategoryFilter />
 
-      <BookSection books={books} />
+       <BookSection
+  title={currentSearch}
+  books={books}
+/>
 
       <Pagination
         currentPage={currentPage}
