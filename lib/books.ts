@@ -11,6 +11,8 @@ export async function getBooks(
 ): Promise<GetBooksResponse> {
   const startIndex = (page - 1) * 8;
 
+  console.log("API KEY EXISTS:", !!API_KEY);
+
   const res = await fetch(
     `https://www.googleapis.com/books/v1/volumes?q=${encodeURIComponent(
       query
@@ -23,6 +25,10 @@ export async function getBooks(
   );
 
   if (!res.ok) {
+    console.log("STATUS:", res.status);
+    console.log("STATUS TEXT:", res.statusText);
+    console.log("BODY:", await res.text());
+
     throw new Error("Failed to fetch books");
   }
 
@@ -41,6 +47,8 @@ export async function getBooks(
 }
 
 export async function getBook(id: string) {
+  console.log("API KEY EXISTS:", !!API_KEY);
+
   const res = await fetch(
     `https://www.googleapis.com/books/v1/volumes/${id}?key=${API_KEY}`,
     {
@@ -51,6 +59,10 @@ export async function getBook(id: string) {
   );
 
   if (!res.ok) {
+    console.log("STATUS:", res.status);
+    console.log("STATUS TEXT:", res.statusText);
+    console.log("BODY:", await res.text());
+
     throw new Error("Failed to fetch book");
   }
 
