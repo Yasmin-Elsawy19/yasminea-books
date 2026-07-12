@@ -14,11 +14,11 @@ export default function BookCard({ book }: BookCardProps) {
 
   const info = book.volumeInfo;
 
-  const image =
-    info.imageLinks?.large?.replace("http://", "https://") ||
-    info.imageLinks?.medium?.replace("http://", "https://") ||
-    info.imageLinks?.thumbnail?.replace("http://", "https://") ||
-    "https://placehold.co/300x450?text=No+Cover";
+   const image =
+  info.imageLinks?.large?.replace("http://", "https://") ||
+  info.imageLinks?.medium?.replace("http://", "https://") ||
+  info.imageLinks?.thumbnail?.replace("http://", "https://") ||
+  "https://placehold.co/300x450.png?text=No+Cover";
 
   return (
     <div className="group flex h-[560px] flex-col overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-md transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
