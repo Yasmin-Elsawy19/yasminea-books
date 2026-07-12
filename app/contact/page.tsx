@@ -98,11 +98,11 @@ export default function ContactPage() {
 
               </div>
 
-              {/* Social */}
+             
             </div>  
           </SlideIn>
 
-          {/* Form */}
+         
 
           <SlideIn direction="right">
 
@@ -153,7 +153,7 @@ export default function ContactPage() {
 
         </div>
 
-        {/* FAQ */}
+        
 
         <div className="mt-24">
 
@@ -204,7 +204,7 @@ export default function ContactPage() {
 
         </div>
 
-        {/* CTA */}
+        
 
         <FadeUp>
 

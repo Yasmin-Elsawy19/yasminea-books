@@ -4,7 +4,7 @@ export default function Footer() {
   return (
     <footer className="mt-20 bg-slate-900 text-white">
       <div className="mx-auto grid max-w-7xl gap-10 px-6 py-14 md:grid-cols-3">
-        {/* Logo */}
+        
         <div>
           <h2 className="text-3xl font-bold text-blue-400">
             Yasminea Books
@@ -15,8 +15,7 @@ export default function Footer() {
             anywhere.
           </p>
         </div>
-
-        {/* Links */}
+ 
         <div>
           <h3 className="mb-4 text-xl font-semibold">
             Quick Links
@@ -47,10 +46,10 @@ export default function Footer() {
             Contact
           </h3>
 
-          <p>Email: hello@yasminea.com</p>
+          <p>Email: yasminelsawy26@gmail.com</p>
 
           <p className="mt-2">
-            Made with ❤️ using Next.js
+            Made with ❤️ by Yasmin Elsawy
           </p>
         </div>
       </div>
